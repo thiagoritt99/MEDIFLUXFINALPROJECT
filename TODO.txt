@@ -1,0 +1,21 @@
+page with daily monthly and yearly revenue, costs, 
+best selling doctors and specialties, common cancel words, 
+common appointmetn words
+
+admn Dashboard
+new appoitmnts b day
+
+patients page new appointments by day
+
+new patients today
+new appoitnments today
+
+toggle today, this week, 30 days
+
+registerForm in Model for navbar
+
+fix async fetches
+
+updateAppointmentForm and AppointmetnForm must  be reconciled
+
+delete forms must be reconciled
